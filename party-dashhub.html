@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Party Dashhub</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: #1a1a1a;
+            color: white;
+        }
+        .container {
+            text-align: center;
+            background: #333;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+        input, button {
+            padding: 0.5rem;
+            margin: 0.5rem;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Party Dashhub</h1>
+        <input type="text" id="username" placeholder="Dein Name" />
+        <br>
+        <button onclick="joinGame()">Beitreten</button>
+    </div>
+
+    <script>
+        function joinGame() {
+            const name = document.getElementById('username').value;
+            if (name) {
+                alert('Willkommen im Hub, ' + name);
+            } else {
+                alert('Bitte gib einen Namen ein.');
+            }
+        }
+    </script>
+</body>
+</html>
