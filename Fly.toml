@@ -1,0 +1,4 @@
+app = 'party-dashhub'
+[http_service]
+internal_port = 80
+force_https = true
